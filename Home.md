@@ -9,12 +9,16 @@ The properties file is also been implemented separately which has all the necess
 
 ## Class
 -> Main - Generates Summary in XML formal for given period
--> MyIdentity - Contains properties to be used in connection string
+
+-> MyIdentity - Contains properties to be used in the connection string
 
 ## Methods
 -> CreateProductObject- Generates product wise summary for given period
+
 -> CreateCustomerObject -  Generates Customer based summary for given period
+
 -> CreateSupplierObject - Generates Supplier wise summary for given period
+
 -> writeToXML - Writes the generated summary as XML file using javax transformer.
 
 -> setIdentity - Sets the user identity for MySQL authentication.
